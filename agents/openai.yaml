@@ -1,4 +1,4 @@
 interface:
   display_name: "Craft Frontend PPT｜网页演讲"
-  short_description: "让网页成为舞台：把讲稿做成在浏览器里讲的演讲，一页一个特效，带离线演讲者窗。"
-  default_prompt: "使用 $craft-frontend-ppt，把讲稿做成网页演讲：先出逐页画面表，再用 runtime 搭骨架、写特效、排练并打包交付。"
+  short_description: "按讲稿和现场设计网页演讲，支持离线翻页、演讲者窗和配乐。"
+  default_prompt: "使用 $craft-frontend-ppt，根据讲述内容和受众选择版式、节奏与动效，交付能在目标环境播放的网页演讲。"

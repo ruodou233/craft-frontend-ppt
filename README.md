@@ -1,13 +1,13 @@
 # 网页演讲｜Web Talks in the Browser
 
-Turn a script into a talk you give from the browser: one slide at a time, one coded effect per slide, music-reactive motion, an offline presenter window and rehearsal timing. Zero dependencies, works from `file://`.
+Build a browser-based talk around what the audience needs to see. Use still images, comparisons, live demos or motion as the story calls for. The bundled stage supports offline playback, speaker notes and rehearsal timing.
 
-让网页成为舞台，让视觉、动效与声音替你的内容开口。这个 skill 只做一件事：把讲稿做成在浏览器里讲的演讲。从讲稿出发写逐页画面表，用自带的翻页底座搭骨架，一页一个编程特效，配乐按页名切换，按 P 打开演讲者窗排练，最后打成一个双击就能讲的文件夹。
+从讲稿和观众出发做网页演讲。既可以停在一张值得细看的照片上，也可以让数据随讲解逐步展开。自带离线翻页底座，按 P 打开演讲者窗，按需使用配乐和排练计时。
 
 ## 可以做些什么
 
-- **从讲稿做一场网页演讲**：“这是我下周的讲稿，帮我做成能在浏览器里放的演讲。”先给你逐页画面表，确认后再做页面和特效。
-- **给关键页加一个会动的论点**：“这一页讲概率选词，能不能让观众看着句子被带偏？”一页一个特效，删掉脚本页面照样完整。
+- **从讲稿做一场网页演讲**：“这是我下周的讲稿，帮我做成能在浏览器里放的演讲。”方向明确就做成品，方向未定可先看代表页。
+- **把推理过程演给观众看**：“这一页讲概率选词，能不能让观众看着句子被带偏？”让变化跟随讲解，静态页面也保留结论。
 - **排练和计时**：按 P 开演讲者窗，看当前页、下一页、备注和每页用时，排练完导出 CSV 看哪几页超时。
 - **改上一场的包、换场合再讲**：复制上一个包再改，页名、动画用到的字、音乐锚点都不会被改坏。
 - **迁移 Claude Design 导出的演讲**：把 `deck-stage` 换成本仓的 `talk-stage`，旧特效基本不用动，单独打开也有演讲者窗。
@@ -18,7 +18,7 @@ Turn a script into a talk you give from the browser: one slide at a time, one co
 
 | 路径 | 内容 |
 |---|---|
-| `SKILL.md` | 给 Agent 读的流程：讲稿 → 逐页画面表 → 骨架 → 特效 → 配乐与视频页 → 排练 → 打包 |
+| `SKILL.md` | 从讲稿、受众和现场条件出发，选择版式、动效、排练和交付方式 |
 | `runtime/talk-stage.js` | 翻页底座（约 800 行，零依赖）：等比缩放、键盘／触摸／翻页笔、跳过页、`#N` 深链接、打印讲义、离线演讲者窗与排练计时 |
 | `runtime/fx-core.js` | 特效运行时：逐帧循环、舞台坐标、音乐能量、画布分层、页生命周期、页内节拍、减少动效、自动降质 |
 | `runtime/deck-tools.js` | Esc 页面总览、T 排练计时胶囊 |
