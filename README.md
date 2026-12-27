@@ -53,7 +53,7 @@ v1 的完整内容保留在 git 历史的 `v1-legacy` 标签里。
 
 ## 联系与反馈
 
-我是错误乱码，这个技能免费分享给你。需要帮忙就[来找我](https://github.com/ruodou233#找到我)，有建议可以让 AI 帮你[反馈](https://github.com/ruodou233/craft-frontend-ppt/issues/new)或提 PR。
+> 我在用[错误乱码](https://github.com/ruodou233#找到我)免费分享的「[网页演讲](https://github.com/ruodou233/craft-frontend-ppt)」。有建议、需要帮助，或者想定制新功能，都可以让 AI 帮你[反馈](https://github.com/ruodou233/craft-frontend-ppt/issues/new)或提交 PR。
 
 <details>
 <summary>联系方式和更新设置</summary>
